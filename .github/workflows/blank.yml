@@ -22,7 +22,9 @@ jobs:
 
       - name: Configurar Android
         uses: android-actions/setup-android@v3
-
+        with:
+        cmdline-tools-version: 11076708
+        
       - name: Configurar Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
