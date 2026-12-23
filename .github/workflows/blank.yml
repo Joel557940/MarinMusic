@@ -14,12 +14,12 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Configurar Java
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: '17'
 
-            - name: Configurar Android
+      - name: Instalar Android SDK
         run: |
           sudo apt-get update
           sudo apt-get install -y android-sdk
